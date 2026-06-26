@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratespiel</title>
+    <style>
+        body {
+            background-color: powderblue;
+            font-family: Arial, sans-serif;
+            text-align: left;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: rgb(204, 0, 255)">Ratespiel</h1>
+    <input id="guessInput" placeholder="Gib deine Zahl ein" required maxlength="10"
+    autocomplete="off" pattern="[0-9]*" inputmode="numeric" type = "number"
+    style="color: black; background-color: white; border: 1px solid black; padding: 5px; font-size: 16px;">
+    <button onclick="submitGuess()" style="color: black;
+                                    background-color: rgb(204, 0, 255);
+                                    border: 1px solid black;
+                                    padding: 5px;
+                                    font-size: 20px;
+                                    font-weight: bold;">Raten</button>
+    <script>
+        function submitGuess() {
+            const guessInput = document.getElementById('guessInput');
+            
+            const guess = parseInt(guessInput.value);
+            if (isNaN(guess)) {
+                alert('Bitte gib eine gültige Zahl ein.');
+                return;
+            }
+            alert('Dein Tipp: ' + guess);
+        }
+    </script>
+</body>
+</html>
