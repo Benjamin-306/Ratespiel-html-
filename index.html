@@ -5,32 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ratespiel</title>
     <link rel="icon" href="./img/questionmark.png" type="image/png" sizes="5000x5000">
-    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
-    <h1 style="color: rgb(204, 0, 255); font-size: 50px">Ratespiel</h1>
+    <script src="main.js"></script>
+    <h1>Ratespiel</h1>
     <input id="guessInput" placeholder="Gib deine Zahl ein" required maxlength="10"
-    autocomplete="off" pattern="[0-9]*" inputmode="numeric" type = "number"
-    style="color: black; background-color: white; border: 3px outset dodgerblue; padding: 5px; margin: 5px; font-size: 20px;">
-    <button onclick="submitGuess()">Raten</button>
-    <script>
-        function submitGuess() {
-            const guessInput = document.getElementById('guessInput');
-            
-            const guess = parseInt(guessInput.value);
-            if (isNaN(guess)) {
-                alert('Bitte gib eine gültige Zahl ein.');
-                return;
-            }
-            alert('Dein Tipp: ' + guess);
-        }
-    </script>
+    autocomplete="off" pattern="[0-9]*" inputmode="numeric" type = "number">
+    <button onclick="checkGuess()">Raten</button>
     <br>
     <br>
     <button onclick="window.location.href='index.html'">Neues Spiel</button>
     <br>
     <br>
     <button onclick="window.location.href='rules.html'">Regeln</button>
+    <br>
+    <p id="result"></p>
     <br>
     <br>
     <br>
