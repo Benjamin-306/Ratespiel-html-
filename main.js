@@ -16,6 +16,7 @@ document.addEventListener("keydown", function(event){
 
 function checkGuess() {
     const userGuess = parseInt(document.getElementById('guessInput').value);
+    attempts++
 
     if (userGuess === secretNumber) {
         document.getElementById('result').innerHTML = `Glückwunsch du hast die Zahl ${secretNumber} in ${attempts} Versuchen erraten.`;
