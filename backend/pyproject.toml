@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ranking-service"
+version = "0.1.0"
+description = "Small Flask service to manage a ranking JSON in S3"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "Flask==3.0.3",
+  "boto3==1.35.16",
+  "gunicorn==22.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["app"]
+
+[tool.poetry]
+package-mode = false
